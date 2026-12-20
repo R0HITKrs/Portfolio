@@ -96,6 +96,5 @@ export const PROJECTS = [
 
 export const CONTACT = {
   address: "New Delhi",
-  phoneNo: "+91 7397568325",
   email: "rohitkrs1234@gmail.com",
 };

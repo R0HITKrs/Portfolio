@@ -120,6 +120,6 @@ export const PROJECTS = [
 ];
 
 export const CONTACT = {
-  address: "New Delhi",
+  address: "Karnataka",
   email: "rohitkrs1234@gmail.com",
 };
